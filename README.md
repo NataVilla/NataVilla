@@ -13,7 +13,6 @@ Vengo de apoyar equipos internos de finanzas, producción y ventas, y de más de
 | [Chatbot de gastos](https://github.com/NataVilla/Chatbot-gastos) | Bot de Telegram que registra gastos escritos como se hablan, responde preguntas sobre ellos y envía el resumen del mes con gráfica. Desplegado en Railway, con CI en GitHub Actions. | Python, FastAPI, PostgreSQL, API de Claude, Docker |
 | [Salón de belleza: API](https://github.com/NataVilla/Salon_de_belleza_online) | API REST para un sistema de citas en línea (proyecto SENA): usuarios y clientes, validaciones en español, pruebas e2e y de carga, despliegue en Railway. | NestJS, TypeORM, PostgreSQL |
 | [Salón de belleza: front](https://github.com/NataVilla/Prueba_salon_angular2) | Interfaz web para administrar los clientes del salón, conectada a la API. | Angular |
-| [Teslo Shop](https://github.com/NataVilla/teslo-shop) | API de una tienda: productos con imágenes, paginación, búsqueda por título o slug y actualizaciones en transacción. | NestJS, TypeORM, PostgreSQL, Docker |
 | [Inventario con FastAPI](https://github.com/NataVilla/Inventario_fastAPI) | CRUD de productos de inventario con FastAPI. | Python, FastAPI |
 | [Análisis de retailers](https://github.com/NataVilla/Data) | Análisis de los 25 retailers más grandes de Estados Unidos con preguntas de negocio. | Python, pandas, seaborn |
 
