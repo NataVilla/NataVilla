@@ -44,5 +44,4 @@ Vengo de apoyar equipos internos de finanzas, producción y ventas, y de más de
 ## Contacto
 
 - 📫 Correo: nataye7@gmail.com
-<!-- Si tienes LinkedIn, agrega aquí una línea como esta:
-- 💼 LinkedIn: https://www.linkedin.com/in/natalia-villa-toro -->
+- 💼 LinkedIn: https://www.linkedin.com/in/natalia-villa-toro
